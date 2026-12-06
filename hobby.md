@@ -10,10 +10,11 @@ I play guitar in my free time. Here's what that looks like:
 1. Purple Rain solo
 
 ## Gear
-| Item | What I use |
-|------|-----------|
-| Guitar | Steve Vai Gem |
-| Picks | always losing them |
+
+| Item   | What I use          |
+| ------ | ------------------- |
+| Guitar | Steve Vai Gem       |
+| Picks  | always losing them  |
 
 ## Guitar vs. C pointers
 ```c
