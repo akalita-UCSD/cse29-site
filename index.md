@@ -16,7 +16,7 @@ Welcome to my **CSE 29** site. This is *italic*, this is **bold**, and this is <
 
 Check out my guitar [hobby page](hobby.md) or [GitHub](https://github.com/akalita-UCSD).
 
-![a cat](https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg)
+![orcas jumping](https://commons.wikimedia.org/wiki/Special:FilePath/Killerwhales_jumping.jpg)
 
 ---
 
